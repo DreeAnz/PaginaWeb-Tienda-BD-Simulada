@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <!--Tittulo de la pagina-->
+    <title>Tienda Online Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <!--logo que va en la cabesilla-->
+    <div class="logo">
+        <img src="img/logo_carrito.png" width="60px" height="60px">
+        <strong>Tienda Online</strong>
+    </div>
+
+
+    <!--Barra de busqueda-->
+    <div class="barra-busqueda">
+    <input type="text" id="busqueda" placeholder="Buscar productos...">
+    </div>
+
+    <!--Secciones de la pagina-->
+    <nav>
+        <a href="#inicio"><strong>Inicio</strong></a>
+        <a href="#productos"><strong>Tienda</strong></a>
+        <a href="#novedades-section"><strong>Novedades</strong></a>
+        <a href="#contacto"><strong>Contacto</strong></a>
+    </nav>
+
+    <!--Cantidad de productos en el carro-->
+    <div class="contendor-carrito">
+
+        <!--Metodo para sumar cantidad de carrito-->
+        <div class="cart-icon" onclick="toggleCart()">
+        <button ><strong>Carrito</strong> (<span id="cart-count">0</span>)
+        </button>
+        </div>
+
+    <!--contenido del carrito-->
+        <div class="info-carrito">
+            <h2><br>Tu Carrito</h2>
+
+            <div id="cart-items"></div>
+            <h2>Total: $<span id="cart-total">0</span></h2>
+            <button onclick="checkout()">Finalizar Compra</button>
+        </div>
+
+    </div>
+    
+</header>
+
+
+<!--Seccion de inicio del body, para ofertas-->
+<section class="banner" id="inicio">
+
+    <!--Carrucel img-->
+    <div class="carrucel">
+        <img src="img/reloj_oferta.jpg" class="slide active">
+        <img src="img/tablet_oferta.jpg" class="slide">
+        <img src="img/control_oferta.jpg" class="slide">
+    </div>
+
+    <!--Info del carrucel-->
+    <div class="baner-info">
+    <h1>GRAN OFERTA</h1>
+    <p>Descuentos del 50%</p>
+    <button onclick="scrollToProducts()">Comprar Ahora</button>
+    </div>
+</section>
+
+<!--Tarjetas de productos-->
+<section class="products-section" id="productos">
+    <h2><br>Productos Destacados</h2>
+    <div class="contenedor-products" id="product-list"></div>
+</section>
+
+
+<!--Seccion novedades-->
+<section class="novedades-section" id="novedades-section">
+    <h2><br>Últimas Novedades</h2>
+    <p>Aprovecha nuestras promociones limitadas.</p>
+    <div class="novedades" id="novedades">
+
+        <div class="novedades-card">
+        <img src="img/guia_compras.jpg" width="250px" height="150px">
+        <h3>¿No saber como comprar con nosotros?<br>
+        ¡Nosotros te enseñamos como!</h3>
+        </div>
+
+        <div class="novedades-card">
+        <img src="img/promo_mes.jpg" width="250px" height="150px">
+        <h3>Ofertas en todo lo electronico</h3>
+        </div>
+
+        <div class="novedades-card">
+        <img src="img/tendencias.jpg" width="250px" height="150px">
+        <h3>Descubre que hay de nuevo en tecnologia</h3>
+        </div>
+        
+
+    </div>
+</section>
+
+
+<!--Seccion de contacto-->
+<section class="contacto" id="contacto">
+    <h2><br>Contacto</h2>
+
+    <div class="contacto-card">
+    <div class="faq">
+
+            <div class="item">
+                <input type="checkbox" id="p1">
+                <label for="p1"><strong>Facebook</strong></label>
+            <div class="respuesta"> 
+                Tienda_tecnologia_ropa_Oficial1
+            </div>
+            </div>
+
+            <div class="item">
+                <input type="checkbox" id="p2">
+                <label for="p2"><strong>Instagram</strong></label>
+            <div class="respuesta">
+                @Shore_tecnologia_ropa_Oficial
+            </div>
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" id="p3">
+                <label for="p3"><strong>WhatsApp</strong></label>
+            <div class="respuesta">
+                +52 81 57 96 35 68
+            </div>
+            </div>
+            
+    </div>
+
+    <p><br>Si tienes alguna duda, queja o situacion, mandanos un correo directo por medio del siguiente espacio.<br><br>
+    Para que tu correo sea valido debe de incluir un correo, <strong>uno al que tenga acceso</strong> para asi tener una forma de comunicarnos</p>
+
+    <div class="contenedor-ms">
+    
+        <textarea type="mensaje" id="ms" placeholder="Redactanos un correo..."></textarea>
+    
+        <input type="email" id="correo" placeholder="usuario@gmail..">
+        
+        <button onclick=verificarCorreo()><strong>Enviar Mensaje</strong></button>
+    </div>
+
+    </div>
+</section>
+
+    
+<footer>
+    <p>© 2026 Tienda Online - Todos los derechos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
